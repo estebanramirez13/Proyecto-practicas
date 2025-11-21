@@ -1,0 +1,259 @@
+2025-11-21 11:19:50,340 - DEBUG - Iniciando generación de informe con slicers.
+2025-11-21 11:19:50,340 - DEBUG - Columnas del DataFrame sanitizadas: ['Numero', 'Encuestado', 'Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue', 'General', '1', '2', '3', 'FECHA', 'Observaciones']
+2025-11-21 11:19:50,341 - DEBUG - Campos seleccionados para slicers (sanitizados): ['Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue']
+2025-11-21 11:19:50,350 - DEBUG - Campo de valores usado: General
+2025-11-21 11:19:50,351 - ERROR - Error general: [WinError 2] El sistema no puede encontrar el archivo especificado
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 61, in generar_reporte_oficina_nueva_con_slicers
+    shutil.copy2(plantilla_path, output_path)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] El sistema no puede encontrar el archivo especificado
+2025-11-21 11:20:47,707 - DEBUG - Iniciando generación de informe con slicers.
+2025-11-21 11:20:47,708 - DEBUG - Columnas del DataFrame sanitizadas: ['Numero', 'Encuestado', 'Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue', 'General', '1', '2', '3', 'FECHA', 'Observaciones']
+2025-11-21 11:20:47,708 - DEBUG - Campos seleccionados para slicers (sanitizados): ['Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue']
+2025-11-21 11:20:47,717 - DEBUG - Campo de valores usado: General
+2025-11-21 11:20:47,718 - ERROR - Error general: [WinError 2] El sistema no puede encontrar el archivo especificado
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 61, in generar_reporte_oficina_nueva_con_slicers
+    shutil.copy2(plantilla_path, output_path)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] El sistema no puede encontrar el archivo especificado
+2025-11-21 11:21:37,658 - DEBUG - Iniciando generación de informe con slicers.
+2025-11-21 11:21:37,658 - DEBUG - Columnas del DataFrame sanitizadas: ['Numero', 'Encuestado', 'Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue', 'General', '1', '2', '3', 'FECHA', 'Observaciones']
+2025-11-21 11:21:37,659 - DEBUG - Campos seleccionados para slicers (sanitizados): ['Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue']
+2025-11-21 11:21:37,660 - DEBUG - Campo de valores usado: General
+2025-11-21 11:21:37,660 - ERROR - Error general: [WinError 2] El sistema no puede encontrar el archivo especificado
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 61, in generar_reporte_oficina_nueva_con_slicers
+    shutil.copy2(plantilla_path, output_path)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] El sistema no puede encontrar el archivo especificado
+2025-11-21 11:22:46,839 - DEBUG - Iniciando generación de informe con slicers.
+2025-11-21 11:22:46,840 - DEBUG - Columnas del DataFrame sanitizadas: ['Numero', 'Encuestado', 'Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue', 'General', '1', '2', '3', 'FECHA', 'Observaciones']
+2025-11-21 11:22:46,841 - DEBUG - Campos seleccionados para slicers (sanitizados): ['Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue']
+2025-11-21 11:22:46,842 - DEBUG - Campo de valores usado: General
+2025-11-21 11:22:46,842 - ERROR - Error general: [WinError 2] El sistema no puede encontrar el archivo especificado
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 61, in generar_reporte_oficina_nueva_con_slicers
+    shutil.copy2(plantilla_path, output_path)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] El sistema no puede encontrar el archivo especificado
+2025-11-21 11:23:51,400 - DEBUG - Iniciando generación de informe con slicers.
+2025-11-21 11:23:51,404 - DEBUG - Columnas del DataFrame sanitizadas: ['Numero', 'Encuestado', 'Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue', 'General', '1', '2', '3', 'FECHA', 'Observaciones']
+2025-11-21 11:23:51,404 - DEBUG - Campos seleccionados para slicers (sanitizados): ['Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue']
+2025-11-21 11:23:51,405 - DEBUG - Campo de valores usado: General
+2025-11-21 11:23:51,406 - ERROR - Error general: [WinError 2] El sistema no puede encontrar el archivo especificado
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 61, in generar_reporte_oficina_nueva_con_slicers
+    shutil.copy2(plantilla_path, output_path)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] El sistema no puede encontrar el archivo especificado
+2025-11-21 11:25:26,166 - DEBUG - Iniciando generación de informe con slicers.
+2025-11-21 11:25:26,167 - DEBUG - Columnas del DataFrame sanitizadas: ['Numero', 'Encuestado', 'Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue', 'General', '1', '2', '3', 'FECHA', 'Observaciones']
+2025-11-21 11:25:26,167 - DEBUG - Campos seleccionados para slicers (sanitizados): ['Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue']
+2025-11-21 11:25:26,168 - DEBUG - Campo de valores usado: General
+2025-11-21 11:25:26,169 - ERROR - Error general: [WinError 123] El nombre de archivo, el nombre de directorio o la sintaxis de la etiqueta del volumen no son correctos
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 61, in generar_reporte_oficina_nueva_con_slicers
+    shutil.copy2(plantilla_path, output_path)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 123] El nombre de archivo, el nombre de directorio o la sintaxis de la etiqueta del volumen no son correctos
+2025-11-21 11:25:49,510 - DEBUG - Iniciando generación de informe con slicers.
+2025-11-21 11:25:49,511 - DEBUG - Columnas del DataFrame sanitizadas: ['Numero', 'Encuestado', 'Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue', 'General', '1', '2', '3', 'FECHA', 'Observaciones']
+2025-11-21 11:25:49,511 - DEBUG - Campos seleccionados para slicers (sanitizados): ['Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue']
+2025-11-21 11:25:49,513 - DEBUG - Campo de valores usado: General
+2025-11-21 11:25:54,047 - DEBUG - Creando tabla dinámica principal.
+2025-11-21 11:25:54,092 - DEBUG - Configurando campo dinámico: Servicio_Recibido
+2025-11-21 11:25:54,101 - DEBUG - Configurando campo dinámico: El_auxiliar_del_almac_n_que_lo_atendi__fue
+2025-11-21 11:25:54,126 - DEBUG - Creando slicers y conectándolos.
+2025-11-21 11:25:54,129 - DEBUG - Creando slicer para el campo: Servicio_Recibido
+2025-11-21 11:25:54,232 - DEBUG - Slicer creado exitosamente para el campo: Servicio_Recibido
+2025-11-21 11:25:54,232 - DEBUG - Creando slicer para el campo: El_auxiliar_del_almac_n_que_lo_atendi__fue
+2025-11-21 11:25:54,255 - DEBUG - Slicer creado exitosamente para el campo: El_auxiliar_del_almac_n_que_lo_atendi__fue
+2025-11-21 11:25:54,436 - DEBUG - Informe generado y guardado exitosamente.
+2025-11-21 11:37:34,895 - DEBUG - Iniciando generación de informe con slicers.
+2025-11-21 11:37:34,898 - DEBUG - Columnas del DataFrame sanitizadas: ['Numero', 'Encuestado', 'Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue', 'General', '1', '2', '3', 'FECHA', 'Observaciones']
+2025-11-21 11:37:34,899 - DEBUG - Campos seleccionados para slicers (sanitizados): ['Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue']
+2025-11-21 11:37:34,904 - DEBUG - Campo de valores usado: General
+2025-11-21 11:37:39,424 - DEBUG - Creando tabla dinámica principal.
+2025-11-21 11:37:39,472 - DEBUG - Configurando campo dinámico: Servicio_Recibido
+2025-11-21 11:37:39,483 - DEBUG - Configurando campo dinámico: El_auxiliar_del_almac_n_que_lo_atendi__fue
+2025-11-21 11:37:39,510 - DEBUG - Creando slicers y conectándolos.
+2025-11-21 11:37:39,514 - DEBUG - Creando slicer para el campo: Servicio_Recibido
+2025-11-21 11:37:39,632 - DEBUG - Slicer creado exitosamente para el campo: Servicio_Recibido
+2025-11-21 11:37:39,632 - DEBUG - Creando slicer para el campo: El_auxiliar_del_almac_n_que_lo_atendi__fue
+2025-11-21 11:37:39,659 - DEBUG - Slicer creado exitosamente para el campo: El_auxiliar_del_almac_n_que_lo_atendi__fue
+2025-11-21 11:37:39,697 - ERROR - Error al crear tabla dinámica para pregunta '1': (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', 'No pudimos insertar la tabla dinámica en la ubicación seleccionada en la hoja "T+G" porque ya hay una tabla dinámica "ResumenPrincipal" allí. Haz espacio e inténtalo de nuevo.', 'xlmain11.chm', 0, -2146827284), None)
+2025-11-21 11:37:39,720 - ERROR - Error al crear tabla dinámica para pregunta '2': (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', 'No pudimos insertar la tabla dinámica en la ubicación seleccionada en la hoja "T+G" porque ya hay una tabla dinámica "ResumenPrincipal" allí. Haz espacio e inténtalo de nuevo.', 'xlmain11.chm', 0, -2146827284), None)
+2025-11-21 11:37:39,744 - ERROR - Error al crear tabla dinámica para pregunta '3': (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', 'No pudimos insertar la tabla dinámica en la ubicación seleccionada en la hoja "T+G" porque ya hay una tabla dinámica "ResumenPrincipal" allí. Haz espacio e inténtalo de nuevo.', 'xlmain11.chm', 0, -2146827284), None)
+2025-11-21 11:37:39,978 - DEBUG - Informe generado y guardado exitosamente.
+2025-11-21 11:38:22,838 - DEBUG - Iniciando generación de informe con slicers.
+2025-11-21 11:38:22,839 - DEBUG - Columnas del DataFrame sanitizadas: ['Numero', 'Encuestado', 'Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue', 'General', '1', '2', '3', 'FECHA', 'Observaciones']
+2025-11-21 11:38:22,839 - DEBUG - Campos seleccionados para slicers (sanitizados): ['Servicio_Recibido', 'El_auxiliar_del_almac_n_que_lo_atendi__fue']
+2025-11-21 11:38:22,845 - DEBUG - Campo de valores usado: General
+2025-11-21 11:38:26,483 - DEBUG - Creando tabla dinámica principal.
+2025-11-21 11:38:26,526 - DEBUG - Configurando campo dinámico: Servicio_Recibido
+2025-11-21 11:38:26,535 - DEBUG - Configurando campo dinámico: El_auxiliar_del_almac_n_que_lo_atendi__fue
+2025-11-21 11:38:26,566 - DEBUG - Creando slicers y conectándolos.
+2025-11-21 11:38:26,569 - DEBUG - Creando slicer para el campo: Servicio_Recibido
+2025-11-21 11:38:26,671 - DEBUG - Slicer creado exitosamente para el campo: Servicio_Recibido
+2025-11-21 11:38:26,672 - DEBUG - Creando slicer para el campo: El_auxiliar_del_almac_n_que_lo_atendi__fue
+2025-11-21 11:38:26,694 - DEBUG - Slicer creado exitosamente para el campo: El_auxiliar_del_almac_n_que_lo_atendi__fue
+2025-11-21 11:38:26,724 - ERROR - Error al crear tabla dinámica para pregunta '1': (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', 'No pudimos insertar la tabla dinámica en la ubicación seleccionada en la hoja "T+G" porque ya hay una tabla dinámica "ResumenPrincipal" allí. Haz espacio e inténtalo de nuevo.', 'xlmain11.chm', 0, -2146827284), None)
+2025-11-21 11:38:26,746 - ERROR - Error al crear tabla dinámica para pregunta '2': (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', 'No pudimos insertar la tabla dinámica en la ubicación seleccionada en la hoja "T+G" porque ya hay una tabla dinámica "ResumenPrincipal" allí. Haz espacio e inténtalo de nuevo.', 'xlmain11.chm', 0, -2146827284), None)
+2025-11-21 11:38:26,769 - ERROR - Error al crear tabla dinámica para pregunta '3': (-2147352567, 'Ocurrió una excepción.', (0, 'Microsoft Excel', 'No pudimos insertar la tabla dinámica en la ubicación seleccionada en la hoja "T+G" porque ya hay una tabla dinámica "ResumenPrincipal" allí. Haz espacio e inténtalo de nuevo.', 'xlmain11.chm', 0, -2146827284), None)
+2025-11-21 11:38:26,936 - DEBUG - Informe generado y guardado exitosamente.
+2025-11-21 11:42:43,938 - DEBUG - Iniciando generación de informe con plantilla real.
+2025-11-21 11:42:49,559 - ERROR - Error general: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 67, in generar_reporte_oficina_nueva_con_slicers
+    ws_tb = wb.sheets["TB"]
+            ~~~~~~~~~^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 88, in __getitem__
+    return self(key)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 5109, in __call__
+    return Sheet(impl=self.impl(name_or_index))
+                      ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 943, in __call__
+    return Sheet(xl=self.xl(name_or_index))
+                    ~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 236, in __call__
+    v = self._inner(*args, **kwargs)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\gen_py\00020813-0000-0000-C000-000000000046x0x1x9.py", line 36723, in __call__
+    ret = self._oleobj_.InvokeTypes(0, LCID, 2, (9, 0), ((12, 1),),Index
+    	)
+pywintypes.com_error: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+2025-11-21 11:44:55,225 - DEBUG - Iniciando generación de informe con plantilla real.
+2025-11-21 11:45:00,308 - ERROR - Error general: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 67, in generar_reporte_oficina_nueva_con_slicers
+    ws_tb = wb.sheets["TB"]
+            ~~~~~~~~~^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 88, in __getitem__
+    return self(key)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 5109, in __call__
+    return Sheet(impl=self.impl(name_or_index))
+                      ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 943, in __call__
+    return Sheet(xl=self.xl(name_or_index))
+                    ~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 236, in __call__
+    v = self._inner(*args, **kwargs)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\gen_py\00020813-0000-0000-C000-000000000046x0x1x9.py", line 36723, in __call__
+    ret = self._oleobj_.InvokeTypes(0, LCID, 2, (9, 0), ((12, 1),),Index
+    	)
+pywintypes.com_error: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+2025-11-21 11:47:02,986 - DEBUG - Iniciando generación de informe con plantilla real.
+2025-11-21 11:47:08,181 - ERROR - Error general: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 67, in generar_reporte_oficina_nueva_con_slicers
+    ws_tb = wb.sheets["TB"]
+            ~~~~~~~~~^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 88, in __getitem__
+    return self(key)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 5109, in __call__
+    return Sheet(impl=self.impl(name_or_index))
+                      ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 943, in __call__
+    return Sheet(xl=self.xl(name_or_index))
+                    ~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 236, in __call__
+    v = self._inner(*args, **kwargs)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\gen_py\00020813-0000-0000-C000-000000000046x0x1x9.py", line 36723, in __call__
+    ret = self._oleobj_.InvokeTypes(0, LCID, 2, (9, 0), ((12, 1),),Index
+    	)
+pywintypes.com_error: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+2025-11-21 11:52:05,116 - DEBUG - Iniciando generación de informe con plantilla real completa.
+2025-11-21 11:52:10,577 - ERROR - Error general: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 67, in generar_reporte_oficina_nueva_con_slicers
+    ws_tb = wb.sheets["TB"]
+            ~~~~~~~~~^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 88, in __getitem__
+    return self(key)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 5109, in __call__
+    return Sheet(impl=self.impl(name_or_index))
+                      ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 943, in __call__
+    return Sheet(xl=self.xl(name_or_index))
+                    ~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 236, in __call__
+    v = self._inner(*args, **kwargs)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\gen_py\00020813-0000-0000-C000-000000000046x0x1x9.py", line 36723, in __call__
+    ret = self._oleobj_.InvokeTypes(0, LCID, 2, (9, 0), ((12, 1),),Index
+    	)
+pywintypes.com_error: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+2025-11-21 11:53:31,905 - DEBUG - Iniciando generación de informe con plantilla real completa.
+2025-11-21 11:53:36,356 - ERROR - Error general: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 67, in generar_reporte_oficina_nueva_con_slicers
+    ws_tb = wb.sheets["TB"]
+            ~~~~~~~~~^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 88, in __getitem__
+    return self(key)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 5109, in __call__
+    return Sheet(impl=self.impl(name_or_index))
+                      ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 943, in __call__
+    return Sheet(xl=self.xl(name_or_index))
+                    ~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 236, in __call__
+    v = self._inner(*args, **kwargs)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\gen_py\00020813-0000-0000-C000-000000000046x0x1x9.py", line 36723, in __call__
+    ret = self._oleobj_.InvokeTypes(0, LCID, 2, (9, 0), ((12, 1),),Index
+    	)
+pywintypes.com_error: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+2025-11-21 14:19:50,195 - DEBUG - Iniciando generación de informe con plantilla real completa.
+2025-11-21 14:19:50,203 - ERROR - El campo de valores 'Satisfacción General' no existe en los datos.
+2025-11-21 14:20:33,446 - DEBUG - Iniciando generación de informe con plantilla real completa.
+2025-11-21 14:20:33,448 - ERROR - El campo de valores 'Satisfacción General' no existe en los datos.
+2025-11-21 14:20:51,890 - DEBUG - Iniciando generación de informe con plantilla real completa.
+2025-11-21 14:20:51,892 - ERROR - El campo de valores 'Satisfacción_General' no existe en los datos.
+2025-11-21 14:22:20,282 - DEBUG - Iniciando generación de informe con plantilla real completa.
+2025-11-21 14:22:20,290 - ERROR - Error general: [WinError 2] El sistema no puede encontrar el archivo especificado
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 63, in generar_reporte_oficina_nueva_con_slicers
+    shutil.copy2(plantilla_path, output_path)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 453, in copy2
+    _winapi.CopyFile2(src_, dst_, flags)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] El sistema no puede encontrar el archivo especificado
+2025-11-21 14:22:50,293 - DEBUG - Iniciando generación de informe con plantilla real completa.
+2025-11-21 14:23:00,983 - ERROR - Error general: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)
+Traceback (most recent call last):
+  File "C:\Users\ecpereira\OneDrive - Universidad del Norte\General - EQUIPO IM PLANEACIÓN\PRACTICANTE\2025\2025-30\AUTOMATIZANDOESTEBAN (1)\AUTOMATIZANDOESTEBAN\helpers\reporte_oficina_nueva_slicers.py", line 68, in generar_reporte_oficina_nueva_con_slicers
+    ws_tb = wb.sheets["TB"]
+            ~~~~~~~~~^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 88, in __getitem__
+    return self(key)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\main.py", line 5109, in __call__
+    return Sheet(impl=self.impl(name_or_index))
+                      ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 943, in __call__
+    return Sheet(xl=self.xl(name_or_index))
+                    ~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\xlwings\_xlwindows.py", line 236, in __call__
+    v = self._inner(*args, **kwargs)
+  File "C:\Users\ecpereira\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\gen_py\00020813-0000-0000-C000-000000000046x0x1x9.py", line 36723, in __call__
+    ret = self._oleobj_.InvokeTypes(0, LCID, 2, (9, 0), ((12, 1),),Index
+    	)
+pywintypes.com_error: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2147352565), None)

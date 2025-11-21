@@ -1,0 +1,2 @@
+LÍMITE MÁXIMO DE PREGUNTAS CON SLICERS: 24
+Gráficos aprox: ~31

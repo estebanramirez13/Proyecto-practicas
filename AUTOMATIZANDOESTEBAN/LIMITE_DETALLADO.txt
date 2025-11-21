@@ -1,0 +1,10 @@
+ANÁLISIS DETALLADO DE LÍMITE DE SLICERS
+======================================================================
+
+5 preguntas: {'size_mb': 0.06, 'charts': 12, 'trash': 0, 'drawings': 4, 'result': 'SUCCESS'}
+10 preguntas: {'size_mb': 0.07, 'charts': 17, 'trash': 0, 'drawings': 4, 'result': 'SUCCESS'}
+12 preguntas: {'size_mb': 0.07, 'charts': 19, 'trash': 0, 'drawings': 4, 'result': 'SUCCESS'}
+14 preguntas: {'size_mb': 0.08, 'charts': 21, 'trash': 0, 'drawings': 4, 'result': 'SUCCESS'}
+16 preguntas: {'size_mb': 0.08, 'charts': 23, 'trash': 0, 'drawings': 4, 'result': 'SUCCESS'}
+
+LÍMITE MÁXIMO: 16 preguntas

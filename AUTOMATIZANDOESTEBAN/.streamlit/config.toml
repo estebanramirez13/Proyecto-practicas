@@ -1,0 +1,12 @@
+[server]
+headless = false
+port = 8502
+# For local development we allow CORS so the browser client can connect.
+# Setting enableCORS = true avoids the warning about XSRF/CORS incompatibility.
+enableCORS = true
+
+[theme]
+primaryColor = "#2f3e75"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f4fc"
+textColor = "#262730"

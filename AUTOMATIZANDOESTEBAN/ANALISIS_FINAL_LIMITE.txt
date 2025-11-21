@@ -1,0 +1,20 @@
+ANÁLISIS FINAL DE LÍMITE DE SLICERS
+======================================================================
+
+RESUMEN DE TESTS:
+  5 preguntas: {'charts': 12, 'trash': 0, 'size_mb': 0.06, 'result': 'SUCCESS'}
+  10 preguntas: {'charts': 17, 'trash': 0, 'size_mb': 0.07, 'result': 'SUCCESS'}
+  12 preguntas: {'charts': 19, 'trash': 0, 'size_mb': 0.07, 'result': 'SUCCESS'}
+  14 preguntas: {'charts': 21, 'trash': 0, 'size_mb': 0.08, 'result': 'SUCCESS'}
+  16 preguntas: {'charts': 23, 'trash': 0, 'size_mb': 0.08, 'result': 'SUCCESS'}
+  18 preguntas: {'charts': 25, 'trash': 0, 'result': 'SUCCESS'}
+  20 preguntas: {'charts': 27, 'trash': 0, 'result': 'SUCCESS'}
+  22 preguntas: {'charts': 29, 'trash': 0, 'result': 'SUCCESS'}
+  24 preguntas: {'charts': 31, 'trash': 0, 'result': 'SUCCESS'}
+  25 preguntas: {'size_mb': 0.1, 'charts': 32, 'trash': 0, 'drawings': 4, 'result': 'SUCCESS'}
+  26 preguntas: {'size_mb': 0.1, 'charts': 33, 'trash': 0, 'drawings': 4, 'result': 'SUCCESS'}
+  27 preguntas: {'size_mb': 0.1, 'charts': 34, 'trash': 0, 'drawings': 4, 'result': 'SUCCESS'}
+
+LÍMITE MÍNIMO: 27 preguntas
+
+ADVERTENCIA: Tests no generaron [trash]/ — límite real puede ser menor

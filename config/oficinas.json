@@ -1,0 +1,122 @@
+{
+  "Dirección de Tecnología Informática y Comunicaciones": {
+    "script": "Generararchivoexcel_mantenimiento_tic_trimestre",
+    "procesos": [
+      "Sistemas de Información desarrollo, mantenimiento y soporte a usuarios"
+    ]
+  },
+  "Operaciones Tic": {
+    "script": "Generararchivoexcel_mantenimiento_tic_CSU",
+    "procesos": [
+      "Soporte de Servicios TIC"
+    ]
+  },
+  "Dirección de servicios Administrativos": {
+    "script": "Generararchivoexcel_mantenimientoDSA",
+    "procesos": [
+      "Mantenimiento DSA"
+    ]
+  },
+  "Admisiones": {
+    "script": "Generararchivoexcel_admisiones_posgrado",
+    "procesos": [
+      "Satisfacción con respecto al servicio recibido durante el proceso de admisión a posgrado"
+    ]
+  },
+  "Financiamiento Empresarial": {
+    "script": "Generararchivoexcel_Financiamiento_Empresarial",
+    "procesos": [
+      "Servicio prestado en facturación a través de distintas plataformas"
+    ]
+  },
+  "Dirección Financiera": {
+    "script": "Generararchivoexcel_registro_provedores",
+    "procesos": [
+      "Registro de Proveedores"
+    ]
+  },
+  "Sección de Compras": {
+    "script": "Generararchivoexcel_Adquisicion_bienes",
+    "procesos": [
+      "Adquisición de bienes"
+    ]
+  },
+  "Laboratorio de Geotecnia y Materiales de Construcción": {
+    "script": "Generararchivoexcel_laboratorio_geotecnia",
+    "procesos": [
+      "Servicios del Laboratorio de Geotecnia y Materiales de Construcción"
+    ]
+  },
+  "Departamento de Registro": {
+    "script": "Generararchivoexcel_coordinadores",
+    "procesos": [
+      "Informe de calidad coordinadores de Pregrado"
+    ]
+  },
+  "Departamenro de Ingeniería Mecánica": {
+    "script": "Generararchivoexcel_laboratori_cimm",
+    "procesos": [
+      "CIMM"
+    ]
+  },
+  "Tesorería": {
+    "script": "Generararchivoexcel_Tesoreria",
+    "procesos": [
+      "Recaudo Web - Zona Pago",
+      "Recaudo Web - Place to Pay",
+      "Presencial Caja"
+    ]
+  },
+  "Oficina de Registro": {
+    "script": "Generararchivoexcel_oficinaregistro_grado",
+    "procesos": [
+      "Trámite de Grado"
+    ]
+  },
+  "Oficina de Planeación": {
+    "script": "Generararchivoexcel_planeacion",
+    "procesos": [
+      "Satisfación de estadisticas institucionales"
+    ]
+  },
+  "Dirección de Gestión y Relaciones Internacionales": {
+    "script": "Generararchivoexcel_movilidad_entrante",
+    "procesos": [
+      "Movilidad Estudiantil Internacional Entrante No 1",
+      "Movilidad Estudiantil Internacional Entrante No 2",
+      "Gestión de la Movilidad Estudiantil Internacional (saliente)"
+    ]
+  },
+  "Prueba": {
+    "script": "Generararchivoexcel_prueba",
+    "procesos": [
+      "Prueba grafica"
+    ]
+  },
+  "Almacen": {
+    "script": "Generararchivoexcel_Almacen",
+    "procesos": [
+      "Entrega de Insumos y Compras Directas - Entrega de Activos"
+    ]
+  },
+  "Sección de Servicios Generales": {
+    "script": "Generararchivoexcel_servicio_transporte_seguridad_Aseo",
+    "procesos": [
+      "Servicio de transporte",
+      "Seguridad en Uninorte",
+      "Servicios de Aseo"
+    ]
+  },
+  "Registro": {
+    "script": "Generararchivoexcel_certificaciones",
+    "procesos": [
+      "Certificaciones académicas por vía Web"
+    ]
+  },
+  "OFE": {
+    "script": "Generararchivoexcel_OFE",
+    "procesos": [
+      "Servicio OFE"
+    ]
+  }
+}

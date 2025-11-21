@@ -1,0 +1,18 @@
+2025-11-10 14:25:10,479 INFO: [Injector] Inyectando slicers en: TEST_FLUJO_COMPLETO.xlsx (log: TEST_FLUJO_COMPLETO.slicer_injector.log)
+2025-11-10 14:25:16,909 INFO: [Injector] Tabla 'TB' encontrada en 'Digitación'
+2025-11-10 14:25:16,982 DEBUG: [Injector] Intentando Add2 con (tabla, nombre) -> (TB, Oficina)
+2025-11-10 14:25:17,144 DEBUG: [Injector] Add named-args fallo: (-2146827864, 'OLE error 0x800a01a8', None, None)
+2025-11-10 14:25:17,145 DEBUG: [Injector] Add simple fallo: (-2146827864, 'OLE error 0x800a01a8', None, None)
+2025-11-10 14:25:17,146 WARNING: [Injector] Slicer visual no pudo crearse para Oficina
+2025-11-10 14:25:17,147 DEBUG: [Injector] Intentando Add2 con (tabla, nombre) -> (TB, Departamento)
+2025-11-10 14:25:17,267 INFO: [Injector] ✓ Slicer creado: Departamento (solicitado: Departamento)
+2025-11-10 14:25:20,936 INFO: [Injector] ✓✓✓ 1 slicers creados
+2025-11-10 14:25:39,907 INFO: [Injector] Inyectando slicers en: TEST_FLUJO_COMPLETO.xlsx (log: TEST_FLUJO_COMPLETO.slicer_injector.log)
+2025-11-10 14:25:42,792 INFO: [Injector] Tabla 'TB' encontrada en 'Digitación'
+2025-11-10 14:25:42,931 DEBUG: [Injector] Intentando Add2 con (tabla, nombre) -> (TB, Oficina)
+2025-11-10 14:25:43,067 DEBUG: [Injector] Add named-args fallo: (-2146827864, 'OLE error 0x800a01a8', None, None)
+2025-11-10 14:25:43,068 DEBUG: [Injector] Add simple fallo: (-2146827864, 'OLE error 0x800a01a8', None, None)
+2025-11-10 14:25:43,068 WARNING: [Injector] Slicer visual no pudo crearse para Oficina
+2025-11-10 14:25:43,069 DEBUG: [Injector] Intentando Add2 con (tabla, nombre) -> (TB, Departamento)
+2025-11-10 14:25:43,097 INFO: [Injector] ✓ Slicer creado: Departamento (solicitado: Departamento)
+2025-11-10 14:25:44,072 INFO: [Injector] ✓✓✓ 1 slicers creados
